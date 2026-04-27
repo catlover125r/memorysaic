@@ -1,0 +1,22 @@
+name: PhotoMosaic
+options:
+  bundleIdPrefix: com.photomosaic
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+targets:
+  PhotoMosaic:
+    type: application
+    platform: iOS
+    sources:
+      - path: PhotoMosaic
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        SWIFT_STRICT_CONCURRENCY: minimal
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: PhotoMosaic/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.catlover125r.photomosaic
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: QPRCY6MRF2
+        ENABLE_HARDENED_RUNTIME: NO
